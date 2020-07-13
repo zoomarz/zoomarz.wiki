@@ -1,0 +1,1 @@
+[انواع صرافی ارز دیجیتال](https://www.zoomarz.com/11-best-digital-currency-exchangers/)
